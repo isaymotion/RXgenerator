@@ -9,6 +9,7 @@ Offline-capable prescription generator (Philippine setting) that creates a PDF o
 - Medication templates, and an optional (off by default) patient list and prescription history stored only on the device
 - Backup and restore of profiles, signatures and templates (patient data optional) to a JSON file
 - Optional dark 16-bit (GBA-style) theme, switchable from the header
+- **How to Use** (bottom of every screen, `#/how-to-use`): short guides to each part of the app, with a guided tour on the real screens. The words and steps are in `data/howto.js`; `js/tour.js` is the shared engine and is the same file in every app. `js/howto-sheet.js` shows it over the current screen, so a half-written prescription stays in place.
 - In-app Back button (also works with the iOS swipe-back gesture)
 - A5 PDF opens in the iOS share sheet (save, print, AirDrop, send)
 - Installs to the Home Screen and works offline
@@ -28,4 +29,4 @@ Offline-capable prescription generator (Philippine setting) that creates a PDF o
 The 16-bit theme uses the "Press Start 2P" font by CodeMan38 (SIL Open Font License; see `fonts/OFL.txt`).
 
 ---
-This app was created by Isabella Navarro, MD. Latest version October 2026. isaymotion@gmail.com
+This app was created by Isabella Navarro, MD. Latest version December 2026. isaymotion@gmail.com

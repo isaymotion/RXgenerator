@@ -72,6 +72,13 @@ body.gba .it{border-bottom:3px dashed #3f9a66}
 body.gba .msg{background:#1d5a3c;color:#d6f5df;border:3px solid #5ab8ff}
 body.gba footer a{color:#b9a2ff}
 @media(max-width:420px){.row3{grid-template-columns:1fr 1fr}}
+/* How to Use (js/tour.js, js/howto-sheet.js): this app's colours under the names the shared tour expects */
+.foot-help{display:inline-block;padding:12px 16px;font-size:16px;font-weight:700}
+.hw-layer,.hw-offer,.hws{--surface:var(--card);--ink-2:var(--mut);--ink-3:var(--mut);--rule:var(--line);--tint:var(--bg);--accent:var(--blue);--accent-ink:#fff;--focus:var(--blue)}
+body.gba .hw-layer,body.gba .hw-offer,body.gba .hws{--surface:#143a28;--rule:#3f9a66;--accent-ink:#04163a}
+body .hw-page .page__head{display:block;padding:0;border:0;background:none;box-shadow:none;color:inherit}
+body .hw-page .page__head p{font-size:16px;opacity:1}
+body.gba .hw-btn{font-size:11px}
 </style>
 </head>
 <body>
@@ -161,7 +168,10 @@ body.gba footer a{color:#b9a2ff}
 </template>
 <datalist id="gl"></datalist><datalist id="ptl"></datalist>
 
-<footer>This app was created by Isabella Navarro, MD. Latest version October 2026. <a href="mailto:isaymotion@gmail.com">isaymotion@gmail.com</a></footer>
+<footer><a class="foot-help" href="#/how-to-use">How to Use</a><br>This app was created by Isabella Navarro, MD. Latest version December 2026. <a href="mailto:isaymotion@gmail.com">isaymotion@gmail.com</a></footer>
+<script src="data/howto.js"></script>
+<script src="js/tour.js"></script>
+<script src="js/howto-sheet.js"></script>
 <script src="pdf.js"></script>
 <script src="app.js"></script>
 <script src="js/offline.js" defer></script>

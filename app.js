@@ -13,7 +13,7 @@ function tab(t, pop) {
   $('#back').hidden = t === 'Rx';
   if (t === 'Sv') renderSaved(); scrollTo(0, 0);
 }
-addEventListener('popstate', () => { if (TS.length) tab(TS.pop(), true); });
+addEventListener('popstate', () => { if (/^#\//.test(location.hash)) return;   /* a How to Use address, not the app's Back */ if (TS.length) tab(TS.pop(), true); });
 $('#back').onclick = () => { if (TS.length) history.back(); else tab('Rx'); };
 ['Rx', 'Sv', 'Pr'].forEach(k => $('#t' + k).onclick = () => tab(k));
 
